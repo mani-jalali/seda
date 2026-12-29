@@ -1,0 +1,30 @@
+[package]
+name = "seda"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Gdi",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Memory",
+  "Win32_System_DataExchange",
+  "Win32_System_Registry",
+  "Win32_System_Threading",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_UI_Controls",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_Shell",
+  "Win32_Storage_FileSystem",
+] }
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+
+tinyasr = { path = "../third_party/tinyasr", features = ["c-api"] }
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true
