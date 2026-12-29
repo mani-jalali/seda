@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">صدا</string>
+    <string name="accessibility_description">وقتی روی یک باکس متن کلیک می‌کنی، حباب میکروفون صدا را نشان می‌دهد تا حرف بزنی و متن مستقیم در همان باکس نوشته شود. فقط روی باکس‌های قابل نوشتن کار می‌کند و محتوای برنامه‌های دیگر را نمی‌خواند یا ذخیره نمی‌کند.</string>
+</resources>
