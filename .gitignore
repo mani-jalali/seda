@@ -1,0 +1,26 @@
+# secrets — never commit
+*.keystore
+*PASSWORDS*
+*.env
+.env
+
+# models & binaries (see docs/MODELS.md)
+*.tzf
+*.tzf.gz
+*.onnx
+*.onnx.gz
+*.apk
+*.aab
+*.so
+*.a
+*.exe
+*.zip
+
+# build output
+build/
+target/
+toolchain/
+third_party/
+release/
+*.class
+*.dex
